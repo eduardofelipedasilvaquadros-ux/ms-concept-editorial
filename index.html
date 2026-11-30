@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os serviços e os trabalhos da MS Concept.">
+  <meta name="theme-color" content="#faf5eb">
+  <title>MS Concept | Espaço de beleza</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body class="editorial">
+  <header class="header">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="MS Concept, início"><img src="logo.jpg" width="100" height="80" alt="MS Concept"></a>
+      <nav aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#espaco">O espaço</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="titulo">Beleza que combina com você</h1>
+          <p>Conheça a MS Concept e encontre o atendimento que você procura.</p>
+          <a class="button" href="#contato" data-booking>Informações de agendamento</a>
+        </div>
+        <figure class="photo-frame is-arch"><span class="photo-window"><img src="fotos/retrato.jpg" alt="Retrato com maquiagem em tons suaves e cabelo escuro em movimento" fetchpriority="high"></span><figcaption>Maquiagem em tons suaves</figcaption></figure>
+      </div>
+    </section>
+    <section class="wrap editorial-services" id="servicos" aria-labelledby="servicos-titulo">
+      <h2 id="servicos-titulo">Serviços</h2>
+      <div id="service-list" hidden></div>
+      <p id="service-empty">Os serviços serão divulgados aqui em breve.</p>
+    </section>
+    <section class="wrap editorial-lookbook" aria-labelledby="galeria-titulo">
+      <h2 id="galeria-titulo">Cores, ondas e penteados</h2>
+      <div class="photo-grid">
+        <figure class="photo-frame is-gold"><span class="photo-window"><img src="fotos/ondas.jpg" alt="Cabelo castanho comprido com ondas e mechas caramelo" loading="lazy"></span><figcaption>Ondas iluminadas</figcaption></figure>
+        <figure class="photo-frame"><span class="photo-window"><img src="fotos/penteado.jpg" alt="Penteado preso com mechas loiras soltas ao redor do rosto" loading="lazy"></span><figcaption>Coque com mechas soltas</figcaption></figure>
+      </div>
+    </section>
+    <section class="editorial-about" id="espaco" aria-labelledby="espaco-titulo">
+      <div class="wrap">
+        <h2 id="espaco-titulo">Conheça a MS Concept</h2>
+        <p>Acompanhe por aqui as novidades sobre o espaço e a equipe.</p>
+      </div>
+    </section>
+    <section class="contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="contato-titulo">Agende sua visita</h2>
+          <p id="contact-info">O número de agendamento será informado em breve.</p>
+        </div>
+        <a class="button" data-booking href="#contato" hidden>Conversar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">MS Concept</footer>
+</body>
+</html>
